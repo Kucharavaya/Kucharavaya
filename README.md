@@ -1,6 +1,6 @@
 # КУЧЕРЯВАЯ АНАСТАСИЯ
 
-### Junior QA Engineer / Тестировщик 1С
+### Junior QA Engineer 
 
 ## :mailbox_with_no_mail:Контакты:
 
